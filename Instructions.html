@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Instructions | Public Transit in Seattle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Titillium+Web|Oswald" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Titillium Web', sans-serif;
+      background: #212529;
+      color: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    /* Header / Nav */
+    header {
+      background: #343a40;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      font-size: 26px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 0.05em;
+      color: lightgray;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    nav a.active {
+      color: orange;
+      font-weight: bold;
+    }
+
+    /* Main content */
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 25px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: orange;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #adb5bd;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <h1>Public Transit in Seattle</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="Instructions.html" class="active">Instructions</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <section>
+      <h2>Instructions</h2>
+      <p>
+      This interactive dashboard is designed to help users explore public transit patterns and accessibility across the greater Seattle area. Follow the steps below to navigate and make the most of the map:
+      </p>
+    </section>
+
+    <section>
+      <h2>Navigate the Map</h2>
+      <p>
+      Use your mouse or trackpad to pan across the map and zoom in or out. This allows you to explore different neighborhoods and transit areas in more detail.
+      Zooming in will reveal more detailed information, such as individual transit stops and accessibility features, while zooming out provides a broader view of transit coverage across the region. This allows users to compare accessibility and transit availability at both neighborhood and city-wide scales.
+      </p>
+    </section>
+
+    <section>
+      <h2>Explore Layers</h2>
+      <p>
+      Toggle different map layers on and off using the layer control panel. Each layer represents a different dataset, such as bus stops, neighborhoods, and light rail lines. Turning layers on and off help you focus on the different areas of transit and light rail stops within Seattle. 
+      </p>
+    </section>
+
+    <section>
+      <h2>Interact with Features</h2>
+      <p>
+        Click on map elements(such as transit stops) to view additional information. Pop-ups will display key details about each location.
+        <br><br>
+        For transit stops, the pop-up includes an accessibility score ( 0 - 4 ) which would reflect how inclusive a specific stop is. This score is based on the availability of features such as the following:
+        <ul>
+          <li>ADA Accessibility (for individuals with disabilities)</li>
+          <li>Shelter</li>
+          <li>Bike racks</li>
+        </ul>
+
+        <br><br>
+        Score Meaning:
+        <ul>
+          <li>0 = Inadequate accessibility (No  features available for accessibility)</li>
+          <li>1 = Okay (Few/ little to feature available for accessibility)</li>
+          <li>2 = Good accessibility (Scarce amount of accessibility)</li>
+          <li>3 = Greater accessibility (Most amount of features available within the area)</li>
+          <li>4 = High accessible (All key features are present)</li>
+        </ul>
+
+        <br><br>
+        This scoring system helps users quickly compare stops and identify areas with stronger or weaker accessibility support. 
+
+      </p>
+    </section>
+
+    <section>
+      <h2>Interpret the Data</h2>
+      <p>
+      The map visualizes transit infrastructure and usage patterns to support analysis and decision-making. Use the visual patterns like density and buffer zones to make insights about accessibility and connectivity. 
+
+      The dashboard is intended for students, community members, and researchers who are interested in understanding the relationship between transit stops and light rail stops, giving the idea of walking availability. Helping understand public transportation systems and the impact on mobility in the greater Seattle area.
+      </p>
+    </section>
+
+
+  </main>
+
+</body>
+</html>
