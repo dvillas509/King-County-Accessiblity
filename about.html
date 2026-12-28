@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>About | Public Transit in Seattle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Titillium+Web|Oswald" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Titillium Web', sans-serif;
+      background: #212529;
+      color: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    /* Header / Nav */
+    header {
+      background: #343a40;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      font-size: 26px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 0.05em;
+      color: lightgray;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    nav a.active {
+      color: orange;
+      font-weight: bold;
+    }
+
+    /* Main content */
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 25px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: orange;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #adb5bd;
+      padding: 20px;
+    }
+
+    main a {
+      color: #64b5f6;
+    }
+
+    main a:hover {
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <h1>Public Transit in Seattle</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="Instructions.html">Instructions</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <section>
+      <h2>Project Overview</h2>
+      <p>
+      The Seattle Public Transit Accessibility Dashboard explores how accessible public transportation is across Seattle neighborhoods. Using datasets from Seattle City GIS and King County Metro, the dashboard visualizes bus stops and light rail stations to help users understand how close different communities are to reliable transit. Interactive layers and buffer zones allow users to explore walkable access to transit and compare accessibility between areas.
+
+      Our goal is to highlight patterns of transit connectivity and encourage conversations about mobility, equity, and urban planning. By making transit data easier to explore, this dashboard helps commuters, residents, and policymakers better understand how transportation infrastructure shapes everyday movement in Seattle. 
+      </p>
+    </section>
+
+    <section>
+      <h2>Data Sources</h2>
+      <p>
+        The Link Light Rail Stations dataset from the City of Seattle Open Data Portal provides the locations of Link light rail stations across Seattle, including station names and geographic coordinates. These stations represent key components of Seattle’s high-capacity transit system and serve as important transit hubs connecting neighborhoods across the city. The geographic coordinates allow each station to be mapped within the dashboard and displayed with interactive pop-ups.
+        The dataset can be accessed <a href="https://data.seattle.gov/dataset/Light-Rail-Stations/nng6-bzbm/about_data">here.</a>
+        <br><br>
+        The King County Metro Bus Stops dataset contains point locations for bus stops across King County, including attributes such as stop ID, service status, accessibility features, and route information. For this project, the dataset was cleaned to include only active bus stops within the Seattle jurisdiction. Unnecessary maintenance and database fields were removed to simplify the dataset and improve performance in the web map. 
+        The dataset can be accessed
+        <a href=https://gis-kingcounty.opendata.arcgis.com/datasets/4af32639372044f0b3256c8d0e0f40a7_0/explore>here.</a>
+        <br><br>
+        The Seattle Neighborhoods dataset from Seattle City GIS provides the geographic boundaries of neighborhoods within Seattle. These boundaries allow the dashboard to compare transit accessibility between different parts of the city and help contextualize how transit infrastructure is distributed across neighborhoods. 
+        The dataset can be accessed
+        <a href="https://data-seattlecitygis.opendata.arcgis.com/datasets/b4a142f592e94d39a3bf787f3c112c1d_0/explore">here.</a>
+        <br><br>
+        Together, these datasets allow the dashboard to map transit infrastructure, generate walkability buffers around transit stops and stations, and explore how accessible public transportation is across Seattle neighborhoods.
+
+      </p>
+    </section>
+
+    <section>
+      <h2>Methods and Analysis</h2>
+      <p>
+        Transit stop locations serve as anchor points for analyzing accessibility across Seattle neighborhoods. Using these locations, walking distance buffers were generated to represent approximate access to public transit stops. These buffers illustrate which areas fall within convenient walking distance of transit infrastructure.
+        <br><br>
+        Spatial analysis tools were used to prepare and analyze the data, including:
+        <ul>
+          <li>filtering stops to include only active locations within Seattle</li>
+          <li>cleaning the dataset by removing unnecessary attributes</li>
+          <li>generating walkability buffers around transit stops</li>
+          <li>visualizing accessibility patterns across Seattle neighborhoods</li>
+        </ul>
+        
+        <br><br>
+        Interactive map layers and pop-ups allow users to explore transit access throughout the city and better understand how transportation infrastructure is distributed.
+
+      </p>
+    </section>
+
+    <section>
+      <h2>Tools and Technologies</h2>
+      <p>
+        This project was created using a combination of GIS and web mapping tools, including:
+        <ul>
+          <li>ArcGIS Pro for spatial data cleaning and analysis.</li>
+          <li>Seattle City GIS and King County GIS Open Data for transit datasets.</li>
+          <li>Mapbox for interactive web map visualization.</li>
+          <li>Visual Studio Code (VS Code) was used to develop and edit the website code that powers the dashboard and integrates the interactive map. </li>
+        </ul>
+        These tools were used to transform raw data into an interactive dashboard that communicates patterns of transit accessibility across Seattle.
+      </p>
+    </section>
+    <section>
+      <h2>Original Project Team</h2> 
+      Naod Alemu
+      <br>
+      University of Washington Student
+      <br><br>
+      Mila Bojanic
+      <br>
+      University of Washington Student
+      <br><br>
+      Billy Le
+      <br>
+      University of Washington Student
+      <br><br>
+      Daniel Villasenor
+      <br>
+      University of Washington Student
+
+    </section>
+
+  <section><p>This version was updated by Daniel Villasenor from the original group project.</p></section>
+
+  </main>
+
+</body>
+</html>
