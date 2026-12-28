@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Public Transit in Seattle</title>
+  <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+  <!-- include google web fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Titillium+Web|Oswald" rel="stylesheet">
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.8.1/mapbox-gl.css" rel="stylesheet">
+  <!-- include icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+  <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+  <link rel="stylesheet" href="css/c3.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://api.mapbox.com/mapbox-gl-js/v2.8.1/mapbox-gl.js"></script>
+</head>
+  
+<body>
+  <div id="info">
+    <div id="title">
+        Public Transit in Seattle
+        <span class="nav-links">
+            <a href="about.html">About</a>
+            <a href="Instructions.html">Instructions</a>
+        </span>
+    <div id="subtitle">Last Updated: December 2026</div>
+    </div>
+    <div id="count" class="card">
+      <h5 id="desc">Public transit networks in Seattle</h5>
+    </div>
+    <div id="layers">
+        <label>
+          <input type="checkbox" id="neighborhood-toggle" checked>
+          Neighborhoods
+        </label>
+        <h5>Transit Layers</h5>
+
+        <label>
+            <input type="checkbox" id="bus-stops-toggle" checked>
+            Bus Stops
+        </label><br>
+
+        <label>
+            <input type="checkbox" id="rail-stops-toggle" checked>
+            Light Rail Stops
+        </label><br>
+
+        <hr>
+
+<h5>Walking Access</h5>
+
+<label>
+  <input type="checkbox" id="walk5-toggle" checked>
+  5-minute walk
+</label>
+
+<label>
+  <input type="checkbox" id="walk10-toggle" checked>
+  10-minute walk
+</label>
+
+<label>
+  <input type="checkbox" id="walk15-toggle" checked>
+  15-minute walk
+</label>
+  </div>
+
+  <div id="score-chart"></div>
+
+  <div id="transit-index">
+    <h5>Neighborhood Transit Quality & Access Index</h5>
+    <p style="color: lightgray; font-size: 13px; margin: 0 0 8px 0;">Index Scores</p>
+    <ul>
+        <li>Accessibility +2</li>
+        <li>Shelter +1</li>
+        <li>Bike Racks +1</li>
+    </ul>
+    <p style="color: lightgray; font-size: 13px; margin: 0 0 6px 0;">Score out of 4:</p>
+    <div class="score-row"><span>4</span><span>Excellent</span></div>
+    <div class="score-row"><span>3</span><span>Great</span></div>
+    <div class="score-row"><span>2</span><span>Good</span></div>
+    <div class="score-row"><span>1</span><span>Okay</span></div>
+    <div class="score-row" style="border-bottom: none;"><span>0</span><span>Inadequate</span></div>
+    <p style="font-size: 12px; color: lightgray;">No stop scores 4 because the data lists no bike racks. Click a stop to see walking distances.</p>
+  </div>
+    <div id="footer">
+
+    </div>
+  </div>
+  <div id="map"></div>
+  <div id="legend"></div>
+
+  <div id="walking-legend">
+    <h5>Walking Access</h5>
+    <div class="legend-item">
+      <span class="legend-circle" style="background-color: #00ff00;"></span>
+      5-min walk (~0.4 km)
+    </div>
+    <div class="legend-item">
+      <span class="legend-circle" style="background-color: #ffff00;"></span>
+      10-min walk (~0.8 km)
+    </div>
+    <div class="legend-item">
+      <span class="legend-circle" style="background-color: #ff0000;"></span>
+      15-min walk (~1.2 km)
+    </div>
+  </div>
+
+  <script src="js/d3.js"></script>
+  <script src="js/c3.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
