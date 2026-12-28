@@ -61,4 +61,4 @@ HTML, CSS, JavaScript, Mapbox GL JS, Turf.js, C3.js and D3.js. The map uses the 
 - [Seattle neighborhoods](https://data-seattlecitygis.opendata.arcgis.com/datasets/b4a142f592e94d39a3bf787f3c112c1d_0/explore)
 
 ## Credits
-Originally a University of Washington group project by Naod Alemu, Mila Bojanic, Billy Le and Daniel Villasenor. This version was updated by Daniel Villasenor. [Original dashboard](https://milaboj.github.io/publicTransitDashboard/index.html)
+Originally a University of Washington group project by Naod Alemu, Mila Bojanic, Billy Le and Daniel Villasenor. This version was updated by Daniel Villasenor. [Original dashboard]([https://milaboj.github.io/publicTransitDashboard/index.html](https://github.com/milaboj/publicTransitDashboard))
